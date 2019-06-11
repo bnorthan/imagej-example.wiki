@@ -1,3 +1,3 @@
 Windows Linux Dual Boot Machine
 
-[Windows Ubuntu Dual Boot](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557)
+[Windows Ubuntu Dual Boot Instructions](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557)
