@@ -22,4 +22,4 @@
 * [Vrapper](http://vrapper.sourceforge.net/home/) for Vim editing
 * [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) to track down performance and memory issues (Commercial, 12 day trial license available)
 
-
+Install gcc and Make
