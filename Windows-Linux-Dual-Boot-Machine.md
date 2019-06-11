@@ -1,6 +1,10 @@
-## Windows Linux Dual Boot Machine Instructions
+## Windows Ubuntu Dual Boot Machine Instructions
 
 [Windows Ubuntu Dual Boot Instructions](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557)
+
+* It is a good idea to boot up windows, shut down, and boot up Ubuntu again to verify everything is set up right and booting Windows does not corrupt the Ubuntu installation. 
+
+[Nvidia Drivers](https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/)
 
 [Google Chrome](https://linuxize.com/post/how-to-install-google-chrome-web-browser-on-ubuntu-18-04/)
 
