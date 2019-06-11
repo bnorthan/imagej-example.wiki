@@ -13,4 +13,5 @@
 [Java Open-JDK 8](https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/install/installOpenJdkDeb.html)
 
 * If you end up with multiple java versions on a machine use
+
 `sudo update-alternatives --config java`
