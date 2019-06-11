@@ -16,6 +16,6 @@
 
 * Note this is not currently the latest version, but I need it for compatibility with JProfiler
 * [Vrapper](http://vrapper.sourceforge.net/home/) for Vim editing
-* [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) to track down performance and memory issues. 
+* [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) to track down performance and memory issues (Commercial, 12 day trial license available)
 
 
