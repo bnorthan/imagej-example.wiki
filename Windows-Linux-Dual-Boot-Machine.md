@@ -9,6 +9,7 @@
 [Eclipse Photon](https://www.eclipse.org/photon/)
 
 * Note this is not currently the latest version, but I need it for compatibility with JProfiler
+* [Vrapper](http://vrapper.sourceforge.net/home/) for Vim editing
 
 [Java Open-JDK 8](https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/install/installOpenJdkDeb.html)
 
