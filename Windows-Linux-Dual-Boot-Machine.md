@@ -4,7 +4,21 @@
 
 * It is a good idea to boot up windows, shut down, and boot up Ubuntu again to verify everything is set up right and booting Windows does not corrupt the Ubuntu installation. 
 
-[Nvidia Drivers](https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/) and [here](https://www.cyberciti.biz/faq/ubuntu-linux-install-nvidia-driver-latest-proprietary-driver/) or Install [Cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
+Nvidia Drivers [Here](https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/) and [here](https://www.cyberciti.biz/faq/ubuntu-linux-install-nvidia-driver-latest-proprietary-driver/) or Install [Cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
+
+Add the following to .bashrc
+
+```
+# add nvcc to path
+export PATH="/usr/local/cuda-9.0/bin/:$PATH"
+
+# add cuda bin to the path
+export PATH="/usr/local/cuda-9.0/lib64/:$PATH"
+
+# add system path to java library path
+export LD_LIBRARY_PATH="/usr/local/cuda-9.0/bin/:$LD_LIBRARY_PATH"
+export LD_LIBRARY_PATH="/usr/local/cuda-9.0/lib64/:$LD_LIBRARY_PATH"
+```
 
 [Google Chrome](https://linuxize.com/post/how-to-install-google-chrome-web-browser-on-ubuntu-18-04/)
 
