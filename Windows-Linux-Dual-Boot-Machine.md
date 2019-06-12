@@ -37,3 +37,9 @@ export LD_LIBRARY_PATH="/usr/local/cuda-9.0/lib64/:$LD_LIBRARY_PATH"
 * [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) to track down performance and memory issues (Commercial, 12 day trial license available)
 
 Install gcc and Make
+
+Install Git
+
+Get Curtis Rueden's dotfiles from [here](https://github.com/ctrueden/dotfiles)
+
+Use [myrepos](https://myrepos.branchable.com/) to get code.  (Note I had to call ```mr update``` twice from home directory to get all the code.  The first time I called it, it seemed to retrieve more dotfiles for imagej, imglib and Fiji, then the second time it retrieved the code)
