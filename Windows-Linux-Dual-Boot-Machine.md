@@ -1,10 +1,8 @@
 # Windows Ubuntu Dual Boot Machine Instructions
-
-## Linux Setup
-
 [Windows Ubuntu Dual Boot Instructions](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557)
 
 * It is a good idea to boot up windows, shut down, and boot up Ubuntu again to verify everything is set up right and booting Windows does not corrupt the Ubuntu installation. 
+## Linux Setup
 
 (Nvidia drivers are only needed if using CUDA, I usually do this as an early step just in case I run into issues and get the system into an unbootable state (it's happened before)) 
 Nvidia Drivers [Here](https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/) and [here](https://www.cyberciti.biz/faq/ubuntu-linux-install-nvidia-driver-latest-proprietary-driver/) or Install [Cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
