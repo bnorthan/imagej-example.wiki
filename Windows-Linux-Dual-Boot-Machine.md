@@ -4,6 +4,7 @@
 
 * It is a good idea to boot up windows, shut down, and boot up Ubuntu again to verify everything is set up right and booting Windows does not corrupt the Ubuntu installation. 
 
+(Nvidia drivers are only needed if using CUDA, I usually do this as an early step just in case I run into issues and get the system into an unbootable state (it's happened before)) 
 Nvidia Drivers [Here](https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/) and [here](https://www.cyberciti.biz/faq/ubuntu-linux-install-nvidia-driver-latest-proprietary-driver/) or Install [Cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 
 Add the following to .bashrc
@@ -43,5 +44,7 @@ Install Git
 Get Curtis Rueden's dotfiles from [here](https://github.com/ctrueden/dotfiles)
 
 Use [myrepos](https://myrepos.branchable.com/) to get code.  (Note I had to call ```mr update``` twice from home directory to get all the code.  The first time I called it, it seemed to retrieve more dotfiles for imagej, imglib and Fiji, then the second time it retrieved the code).  Edit name and email in .gitconfig
+
+Import [ImageJ Preferences](https://github.com/imagej/imagej/tree/master/config) into eclipse following these [instructions](https://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftimpandexp.htm)
 
 
