@@ -42,4 +42,6 @@ Install Git
 
 Get Curtis Rueden's dotfiles from [here](https://github.com/ctrueden/dotfiles)
 
-Use [myrepos](https://myrepos.branchable.com/) to get code.  (Note I had to call ```mr update``` twice from home directory to get all the code.  The first time I called it, it seemed to retrieve more dotfiles for imagej, imglib and Fiji, then the second time it retrieved the code)
+Use [myrepos](https://myrepos.branchable.com/) to get code.  (Note I had to call ```mr update``` twice from home directory to get all the code.  The first time I called it, it seemed to retrieve more dotfiles for imagej, imglib and Fiji, then the second time it retrieved the code).  Edit name and email in .gitconfig
+
+
