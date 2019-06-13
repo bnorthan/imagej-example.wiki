@@ -23,7 +23,7 @@ export LD_LIBRARY_PATH="/usr/local/cuda-9.0/lib64/:$LD_LIBRARY_PATH"
 
 [Google Chrome](https://linuxize.com/post/how-to-install-google-chrome-web-browser-on-ubuntu-18-04/)
 
-[How to create short cuts on desktop](https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-10-cosmic-cuttlefish-linux)
+[How to create short cuts on desktop](https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-10-cosmic-cuttlefish-linux) (short cuts can also be copied from /usr/share/applications/)
 
 [Java Open-JDK 8](https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/install/installOpenJdkDeb.html)
 
